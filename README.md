@@ -134,7 +134,3 @@ I'm a **backend-focused Full-Stack Engineer** with **2+ years** of professional 
 <p align="center">
   <b>"Code is not just syntax — it's how we model the world."</b>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=natiTED&style=flat-square&color=2F81F7&label=Profile+views" alt="Profile views" />
-</p>
