@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/natnael-tewodros-dev/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://portfolio-natiteds-projects.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:natnaeltewodros9@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://www.credly.com/badges/16efdb14-d603-47e1-b25a-8905851e3572/public_url" alt="AWS SAA" />
+  <a href="https://www.credly.com/badges/16efdb14-d603-47e1-b25a-8905851e3572/public_url"><img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=for-the-badge" alt="AWS SAA" /></a>
 </p>
 
 ---
